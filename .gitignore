@@ -1,0 +1,11 @@
+# only the page and how it saves data; everything else stays local
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/README.md
+!/index.html
+!/maps/
+!/server.py
+!/Abrir Quanahbrasil.bat
+*.tmp
